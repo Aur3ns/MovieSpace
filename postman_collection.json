@@ -1,0 +1,191 @@
+{
+  "info": {
+    "name": "MovieSpace Final Project",
+    "description": "Postman tests for authentication, catalogue, images and profile CRUD.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "movieId",
+      "value": "1"
+    },
+    {
+      "key": "userMovieId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"New\",\n  \"lastName\": \"User\",\n  \"email\": \"newuser@example.com\",\n  \"username\": \"newuser\",\n  \"password\": \"MovieSpace1!\",\n  \"confirmPassword\": \"MovieSpace1!\",\n  \"avatarUrl\": \"\",\n  \"bio\": \"I love movies.\",\n  \"favoriteGenres\": \"Sci-Fi, Drama\"\n}"
+            },
+            "url": "{{baseUrl}}/api/auth/register"
+          }
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"chadi\",\n  \"password\": \"MovieSpace1!\"\n}"
+            },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Current User",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/auth/me"
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Movies",
+      "item": [
+        {
+          "name": "Browse Catalogue",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/catalog?page=1&limit=12"
+          }
+        },
+        {
+          "name": "Search Catalogue",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/catalog?search=Casablanca"
+          }
+        },
+        {
+          "name": "Add Manual Image",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"My Movie\",\n  \"imageUrl\": \"https://example.com/poster.jpg\",\n  \"personalRating\": 8,\n  \"personalReview\": \"A great movie.\"\n}"
+            },
+            "url": "{{baseUrl}}/api/movies/manual"
+          }
+        },
+        {
+          "name": "My Movies",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/movies/mine"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Profile",
+      "item": [
+        {
+          "name": "Read Profile",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/profile"
+          }
+        },
+        {
+          "name": "Update Profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Chadi\",\n  \"lastName\": \"MovieFan\",\n  \"email\": \"chadi@example.com\",\n  \"avatarUrl\": \"\",\n  \"bio\": \"Updated MovieSpace profile.\",\n  \"favoriteGenres\": \"Sci-Fi, Animation\",\n  \"mood\": \"Cinematic\",\n  \"currentStatus\": \"Testing the final project\"\n}"
+            },
+            "url": "{{baseUrl}}/api/profile"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Social Features",
+      "item": [
+        {
+          "name": "Search Users",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/users/search?q=stan"
+          }
+        },
+        {
+          "name": "View User Profile",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/users/stan"
+          }
+        },
+        {
+          "name": "Get Movie Comments",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/movie-comments/335984"
+          }
+        },
+        {
+          "name": "Post Movie Comment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"movieTitle\": \"Blade Runner 2049\",\n  \"moviePosterUrl\": \"https://image.tmdb.org/t/p/w500/example.jpg\",\n  \"commentText\": \"Excellent movie.\"\n}"
+            },
+            "url": "{{baseUrl}}/api/movie-comments/335984"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750">
+<rect width="500" height="750" fill="#d8e4f3"/>
+<rect x="25" y="25" width="450" height="700" fill="#fff" stroke="#003399" stroke-width="6"/>
+<text x="250" y="355" text-anchor="middle" font-family="Arial" font-size="42" fill="#003399">MovieSpace</text>
+<text x="250" y="410" text-anchor="middle" font-family="Arial" font-size="26" fill="#555">No Poster</text>
+</svg>

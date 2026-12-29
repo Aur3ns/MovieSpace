@@ -1,0 +1,21 @@
+{
+  "name": "moviespace-final-project",
+  "version": "1.0.0",
+  "description": "A MySpace-inspired social movie website built with Vue, Vuetify, Node.js and MySQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "USE_DEMO_DATA=true node server.js",
+    "import:movies": "node scripts/import-movies.js",
+    "download:posters": "node scripts/download-posters.js"
+  },
+  "author": "ESIEA x UMICH",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.5"
+  }
+}
