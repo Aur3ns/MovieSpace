@@ -6,7 +6,7 @@
 
 **A social space for film enthusiasts, inspired by the social web of the early 2000s.**
 
-[Presentation](presentation/MovieSpace_Presentation.pptx) · [Portfolio preview](https://aur3ns.github.io/MovieSpace/) · [Run locally](#run-locally)
+[Presentation](presentation/MovieSpace_Presentation.pptx) · [Run locally](#run-locally)
 
 <img alt="Vue 3" src="https://img.shields.io/badge/Vue-3-42b883?logo=vuedotjs&logoColor=white">
 <img alt="Vuetify" src="https://img.shields.io/badge/Vuetify-3-1867c0?logo=vuetify&logoColor=white">
@@ -35,7 +35,27 @@ Developed during the summer 2026 engineering program at the University of Michig
 - Vue 3 and Vuetify interface with a retro-inspired design.
 - MySQL persistence, optional TMDB integration and an in-memory demo mode.
 
-<img src="docs/assets/moviespace-about.png" alt="Screenshot of the original MovieSpace application" width="100%">
+## Screenshots
+
+Screenshots taken from the original final-project presentation, showing the actual MovieSpace interface.
+
+### Film discovery
+
+<img src="docs/assets/moviespace-catalogue.png" alt="MovieSpace catalogue with film cards, search and TMDB integration" width="100%">
+
+### Personal profiles
+
+<img src="docs/assets/moviespace-profile.png" alt="MovieSpace user profile with film favorites, Top 8, and profile customization" width="100%">
+
+### Social features and film details
+
+| User discovery | Movie details and comments |
+| :---: | :---: |
+| <img src="docs/assets/moviespace-users.png" alt="MovieSpace user search" width="100%"> | <img src="docs/assets/moviespace-details.png" alt="MovieSpace film details and comments dialog" width="100%"> |
+
+### Home page
+
+<img src="docs/assets/moviespace-about.png" alt="Original MovieSpace homepage" width="100%">
 
 ## Architecture
 
@@ -70,8 +90,6 @@ npm run import:movies
 npm start
 ```
 
-The public GitHub Pages preview is a separate, browser-only catalogue explorer. It does not expose a live Express server, accounts or a production database.
-
 ## Project files
 
 - `public/` — original Vue/Vuetify frontend
@@ -80,7 +98,7 @@ The public GitHub Pages preview is a separate, browser-only catalogue explorer. 
 - `data/` and `scripts/` — catalogue and import helpers
 - [Postman collection](postman_collection.json) — API documentation and requests
 - [Original presentation (PowerPoint)](presentation/MovieSpace_Presentation.pptx) — final university presentation
-- `docs/` — lightweight public portfolio preview
+- `docs/assets/` — original presentation screenshots
 
 ## Publication notes
 
